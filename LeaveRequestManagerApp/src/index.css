@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+body {
+  background: #f7f7f4;
+  color: #1f2933;
+}
+
+button,
+a,
+input,
+select {
+  transition: 0.15s ease;
+}
